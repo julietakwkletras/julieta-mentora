@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mentoría literaria de Julieta">
+  <title>Julieta Mentora Literaria</title>
+  <style>
+    :root { --ink: #2f2927; --paper: #fffaf4; --accent: #7d3f32; --warm: #e4bd82; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem 1.25rem; color: var(--ink); background: linear-gradient(145deg, #f7ead9, var(--paper) 55%, #edd5b5); font-family: Georgia, "Times New Roman", serif; }
+    main { width: min(100%, 760px); text-align: center; }
+    h1 { margin: 0; font-size: clamp(2.4rem, 7vw, 4.8rem); font-weight: 500; letter-spacing: -0.055em; line-height: .95; }
+    .line { width: 4rem; height: 2px; margin: 1.75rem auto; background: var(--accent); }
+    .intro { max-width: 580px; margin: 0 auto 2rem; font-size: clamp(1.1rem, 2.5vw, 1.4rem); line-height: 1.55; }
+    figure { margin: 0 0 2rem; overflow: hidden; border-radius: 12rem 12rem 1rem 1rem; box-shadow: 0 1.25rem 3rem rgba(71, 40, 23, .18); background: var(--warm); }
+    img { display: block; width: 100%; aspect-ratio: 1.45 / 1; object-fit: cover; object-position: center; }
+    .cta { display: inline-block; padding: .95rem 1.55rem; border-radius: 999px; background: var(--accent); color: white; font-family: Arial, sans-serif; font-size: .9rem; font-weight: 700; letter-spacing: .04em; text-decoration: none; text-transform: uppercase; transition: transform .2s ease, background .2s ease; }
+    .cta:hover, .cta:focus-visible { background: #5f2d24; transform: translateY(-2px); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Julieta<br>Mentora Literaria</h1>
+    <div class="line" aria-hidden="true"></div>
+    <p class="intro">Te acompaño en el proceso de escritura y de pulir tu libro para que quede en su mejor versión.</p>
+    <figure><img src="assets/dsc-0048.jpg" alt="Una escritora trabajando junto a un café"></figure>
+    <a class="cta" href="#contacto">Empezar conmigo</a>
+  </main>
+</body>
+</html>
